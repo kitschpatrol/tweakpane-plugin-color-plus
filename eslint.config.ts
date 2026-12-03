@@ -2,8 +2,6 @@ import { eslintConfig } from '@kitschpatrol/eslint-config'
 
 export default eslintConfig(
 	{
-		// Chagent generates the changelog.
-		ignores: ['**/changelog.md'],
 		type: 'lib',
 	},
 	{
