@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [0.7.3] - 2026-12-03
+
+### Documentation
+
+- Update the readme’s pull request guidance and document chagent’s role in maintaining the changelog.
+
+### Maintenance
+
+- Refresh Vite, Vitest, and Sass, adopt Stylelint 18 through the shared config, and remove redundant ESLint, CSpell, and Knip settings.
+- Update chagent to 0.9.0, which includes a Windows command-injection fix for the changelog tooling.
+- Update pnpm to 12.25.1 and add `.claude/skills` to the workspace’s skill directories.
+- Refresh the GitHub Actions used for CI, release creation, repository metadata sync, and automated dependency updates.
+
 ## [0.7.2] - 2026-11-11
 
 ### Added
@@ -339,3 +354,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.7.0]: https://github.com/kitschpatrol/tweakpane-plugin-color-plus/compare/0.6.2...0.7.0
 [0.7.1]: https://github.com/kitschpatrol/tweakpane-plugin-color-plus/compare/0.7.0...0.7.1
 [0.7.2]: https://github.com/kitschpatrol/tweakpane-plugin-color-plus/compare/0.7.1...0.7.2
+[0.7.3]: https://github.com/kitschpatrol/tweakpane-plugin-color-plus/compare/0.7.2...0.7.3
