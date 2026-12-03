@@ -10,7 +10,6 @@ export default knipConfig({
 		'src/scratch.ts',
 	],
 	ignoreDependencies: [
-		'@kitschpatrol/chagent', // Invoked through bumpp's --execute argument.
 		'stylelint-config-standard-scss', // Loaded through the shared Stylelint configuration factory.
 	],
 })

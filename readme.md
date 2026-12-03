@@ -389,7 +389,7 @@ const tuples = {
 
 The Color Plus plugin supports all [CSS 4 `color()` function strings](https://drafts.csswg.org/css-color-4/#funcdef-color) for the supported color spaces:
 
-_Browsers will consider some of these formats to be invalid as noted below\._
+_Browsers will consider some of these formats to be invalid as noted below._
 
 ```ts
 const functions = {
@@ -542,9 +542,9 @@ Ryan Kiley's recent [tweakpane-plugin-wide-gamut](https://github.com/ryankiley/t
 
 [Issues](https://github.com/kitschpatrol/tweakpane-plugin-color-plus/issues) are welcome and appreciated.
 
-Please open an issue to discuss changes before submitting a pull request. Unsolicited PRs (especially AI-generated ones) are unlikely to be merged.
+Please open an issue to discuss changes before submitting a pull request. Unsolicited PRs are unlikely to be merged.
 
-This repository uses [@kitschpatrol/shared-config](https://github.com/kitschpatrol/shared-config) (via its `ksc` CLI) for linting and formatting, plus [MDAT](https://github.com/kitschpatrol/mdat) for readme placeholder expansion.
+This repository uses [ksc](https://github.com/kitschpatrol/shared-config) to handle linting and formatting with the usual tools, plus [mdat](https://github.com/kitschpatrol/mdat) for readme placeholder expansion, and [chagent](https://github.com/kitschpatrol/chagent) to maintain the [changelog](changelog.md).
 
 ## License
 
