@@ -6,6 +6,7 @@ import pluginCss from './styles/plugin.scss?inline'
 export const id = 'color-plus'
 
 // Tweakpane installs this compiled stylesheet when the bundle is registered.
+// eslint-disable-next-line ts/no-unnecessary-type-annotations -- Keeps a local string binding so the declarations do not re-export the ?inline stylesheet module
 export const css: string = pluginCss
 
 // Export plugins array with explicit typing

@@ -60,7 +60,7 @@ export class ColorSwatchView implements View {
 	private update(): void {
 		const value = this.value.rawValue
 
-		this.swatchRealElement.style.opacity = value.alpha.toString()
+		this.swatchRealElement.style.opacity = String(value.alpha)
 		this.swatchRealElement.style.backgroundColor = value.serialize({
 			alpha: false,
 			format: 'oklch',

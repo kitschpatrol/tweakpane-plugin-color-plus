@@ -66,7 +66,6 @@ for (const [title, sectionParams] of Object.entries(paramsInputs)) {
 			}
 		}
 
-		// eslint-disable-next-line ts/no-unnecessary-type-assertion
 		folder.addBinding(sectionParams as Record<string, unknown>, label, bindingOptions)
 	}
 }
@@ -103,7 +102,6 @@ for (const [title, sectionParams] of Object.entries(paramsPalettes)) {
 			}
 		}
 
-		// eslint-disable-next-line ts/no-unnecessary-type-assertion
 		folder.addBinding(sectionParams as Record<string, unknown>, label, bindingOptions)
 	}
 }

@@ -264,9 +264,9 @@ function toDecimalPrecisionForCoordinate(
  * Transforms the input string to expand supported import formats
  *
  * - `0x`- and `0X`-prefixed hex string support
- * - Legacy HSL compatibility: The built-in Tweakpane color input control accepts
- *   HSL strings without `%` units, e.g. `hsl(20, 15, 30)`, but color.js and the
- *   CSS standard do not.
+ * - Legacy HSL compatibility: The built-in Tweakpane color input control
+ *   accepts HSL strings without `%` units, e.g. `hsl(20, 15, 30)`, but color.js
+ *   and the CSS standard do not.
  */
 function legacyTweakpaneColorStringNormalization(value: string): string {
 	const trimmed = value.trim()
