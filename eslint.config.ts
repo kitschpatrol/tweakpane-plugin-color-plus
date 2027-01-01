@@ -16,8 +16,6 @@ export default eslintConfig(
 			'new-cap': ['error', { capIsNewExceptions: ['ClassName'] }],
 			// The default fix adds ES2024's v flag.
 			'require-unicode-regexp': ['error', { requireFlag: 'u' }],
-			// Tweakpane uses null sentinels
-			'ts/no-restricted-types': 'off',
 			// Tweakpane binds methods in constructors
 			'ts/unbound-method': 'off',
 			// These fixes use ES2023's toReversed and toSorted.

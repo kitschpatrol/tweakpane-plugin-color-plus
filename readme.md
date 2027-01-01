@@ -519,8 +519,8 @@ You can see the effect of externalization on the minified library's size below:
 
 | File                                    | Original | Gzip  | Brotli |
 | --------------------------------------- | -------- | ----- | ------ |
-| tweakpane-plugin-color-plus.min.js      | 130 kB   | 42 kB | 37 kB  |
-| tweakpane-plugin-color-plus.lite.min.js | 112 kB   | 38 kB | 33 kB  |
+| tweakpane-plugin-color-plus.min.js      | 129 kB   | 42 kB | 36 kB  |
+| tweakpane-plugin-color-plus.lite.min.js | 111 kB   | 37 kB | 33 kB  |
 
 <!-- /size-table -->
 

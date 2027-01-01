@@ -79,10 +79,12 @@ export class ColorPlus {
 		return colorPlusObjectsAreEqual(this.color, other.color)
 	}
 
+	// eslint-disable-next-line unicorn/prefer-default-parameters -- Public API: a default parameter would not replace null from JavaScript callers
 	public get(prop: Ref, space?: ColorSpaceId): number {
 		return colorJsGet(convert(this.color, space ?? this.color.spaceId) ?? this.color, prop)
 	}
 
+	// eslint-disable-next-line unicorn/prefer-default-parameters -- Public API: a default parameter would not replace null from JavaScript callers
 	public getAll(space?: ColorSpaceId): Coords {
 		// Convert via the local helper (not colorjs's space option) to keep
 		// achromatic hue handling consistent

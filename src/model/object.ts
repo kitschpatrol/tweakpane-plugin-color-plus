@@ -419,7 +419,7 @@ function parseObjectString(value: string): Record<string, unknown> | undefined {
 		const parts = value
 			.replaceAll(/["%',:{}]/gu, ' ')
 			.split(WHITESPACE_REGEX)
-			.filter((part: string) => part !== '')
+			.filter((part) => part !== '')
 
 		// Must have even number of parts to parse manually
 		if (parts.length % 2 !== 0) {

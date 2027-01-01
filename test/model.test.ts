@@ -89,7 +89,7 @@ function getObjectId(object: unknown): symbol {
 	type ObjectWithId = { __id?: symbol }
 
 	const localObject = object as ObjectWithId
-	localObject.__id ??= Symbol(Date.now().toString())
+	localObject.__id ??= Symbol(String(Date.now()))
 	return localObject.__id
 }
 

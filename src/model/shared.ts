@@ -307,7 +307,7 @@ export function getRangeForChannel(spaceId: ColorSpaceId, channelIndex: number):
 	// Assumes correctly ordered channels...
 	// Not sure how to get channel name to index map from color space
 	const coordMeta = Object.values(space.coords).at(channelIndex)
-	const range = coordMeta?.range ?? coordMeta?.refRange ?? undefined
+	const range = coordMeta?.range ?? coordMeta?.refRange
 
 	if (range === undefined) {
 		throw new Error(`Unknown range for channel: ${channelIndex}`)
@@ -367,7 +367,7 @@ export function roundToWhole(value: number): number {
  * precision when digits is undefined.
  */
 export function formatNumber(value: number, digits: number | undefined): string {
-	return digits === undefined ? value.toString() : value.toFixed(Math.max(Math.min(digits, 20), 0))
+	return digits === undefined ? String(value) : value.toFixed(Math.max(Math.min(digits, 20), 0))
 }
 
 /**
